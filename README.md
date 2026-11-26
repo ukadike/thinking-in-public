@@ -42,7 +42,7 @@ It is maintained by Adekemi "Kemi" Sijuwade-Ukadike as part of
 | [`TEMPLATES/`](TEMPLATES/) | Reusable starter files: schema cards, handoffs, briefs, checklists, logs, decision records, navigation maps. |
 | [`EXAMPLES/`](EXAMPLES/) | Real Schema Cards from Small Systems Lab projects. |
 | [`GOVERNANCE/`](GOVERNANCE/) | Accessibility, attribution, consent, AI use, human review, and review protocol policies. |
-| [`PROCESS/`](PROCESS/) | Essays on how and why each part of the method works. |
+| [`PROCESS/`](PROCESS/) | Essays and public notes on how the method and its projects develop. |
 
 ## Who This Is For
 
@@ -62,6 +62,7 @@ It is maintained by Adekemi "Kemi" Sijuwade-Ukadike as part of
 - Handing work to an AI coding agent? Copy [`TEMPLATES/claude-code-handoff.template.md`](TEMPLATES/claude-code-handoff.template.md) and read [`AGENTS.md`](AGENTS.md).
 - Want to see it applied? Read the [`EXAMPLES/`](EXAMPLES/) folder.
 - Building policy for your own team? Start from [`GOVERNANCE/`](GOVERNANCE/).
+- Following the fiscal-sponsorship work? Start with [`PROCESS/fiscal-sponsorship-in-public.md`](PROCESS/fiscal-sponsorship-in-public.md).
 
 ## Related Repositories
 
